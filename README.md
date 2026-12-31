@@ -2,6 +2,8 @@
 
 Tracking how influence shifts in social networks using temporal graph analytics — PageRank, community detection, and node embeddings on a real-world Bitcoin trust network.
 
+![Dynamic Social Influence Ranking System preview](./preview.png)
+
 ## What This Does
 
 Takes the [Bitcoin OTC trust network](https://snap.stanford.edu/data/soc-sign-bitcoinotc.html) (5,881 users, 35,592 timestamped trust ratings), slices it into 10 temporal snapshots, and analyzes how influence, communities, and structural roles evolve over time.
